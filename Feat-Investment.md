@@ -1,0 +1,1 @@
+When money is transferred from the investment account, the transaction charge is $30.00
